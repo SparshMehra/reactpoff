@@ -1,0 +1,462 @@
+/**
+ * Global Styles and Tailwind Configuration
+ *
+ * @file index.css
+ * @author Abdiaziz Muse (A00471783) - UI revamp, scroll animations, code cleanup
+ * @author Bhabin Chudal (A00464169) - Code cleanup, UI improvements
+ * @description Main stylesheet with Tailwind CSS imports, nature-themed animations,
+ *              and global component styles for woodland conservation website
+ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global Body Styles - Nature Theme */
+body {
+  font-family: "Calibri", "Segoe UI", "Roboto", sans-serif;
+  line-height: 1.6;
+  color: #2a231c;
+  font-size: 18px;
+  scroll-behavior: smooth;
+  background: linear-gradient(to bottom, #f9f7f4, #f0ebe4);
+}
+
+body.dark {
+  color: #e1d7c9;
+  background: linear-gradient(to bottom, #1c1917, #292524);
+}
+
+/* Smooth Scrolling for All Elements */
+* {
+  scroll-behavior: smooth;
+}
+
+/* Selection Color - Nature Theme */
+::selection {
+  background-color: #2da160;
+  color: white;
+}
+
+::-moz-selection {
+  background-color: #2da160;
+  color: white;
+}
+
+/* Link Styles - Nature Theme */
+a {
+  display: block;
+  text-decoration: none;
+  overflow-wrap: break-word;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: #2da160;
+}
+
+/* Custom Clip Path for Hero Sections */
+.clipPolygon {
+  clip-path: polygon(
+    0% 0%,
+    100% 0%,
+    100% 68%,
+    99% 90%,
+    96% 97%,
+    93% 100%,
+    6% 100%,
+    3% 98%,
+    1% 87%,
+    0 66%
+  );
+}
+
+/* Nature-Themed Custom Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes leafFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-10px) rotate(5deg);
+  }
+  75% {
+    transform: translateY(-5px) rotate(-5deg);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+/* Animation Utilities */
+.animate-fadeIn {
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.animate-slideIn {
+  animation: slideIn 0.5s ease-out;
+}
+
+.animate-spin-slow {
+  animation: spin-slow 3s linear infinite;
+}
+
+.animate-leaf-float {
+  animation: leafFloat 4s ease-in-out infinite;
+}
+
+/* Glass Morphism Effect */
+.glass {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.dark .glass {
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Nature Gradient Backgrounds */
+.bg-nature-gradient {
+  background: linear-gradient(135deg, #2da160 0%, #113524 100%);
+}
+
+.bg-earth-gradient {
+  background: linear-gradient(135deg, #a89578 0%, #6b5d47 100%);
+}
+
+.bg-peaceful-gradient {
+  background: linear-gradient(135deg, #7dbfff 0%, #0047a3 100%);
+}
+
+/* Tailwind Component Layer */
+@layer components {
+  /* Form Input Styles */
+  .form-input {
+    @apply w-full px-4 py-3 border rounded-md focus:outline-none focus:ring-2 focus:ring-green-500;
+  }
+
+  /* Form Label Styles */
+  .form-label {
+    @apply block text-lg font-medium mb-2 flex items-center;
+  }
+
+  /* Typography Hierarchy */
+  .primaryHeading {
+    @apply text-4xl font-bold;
+  }
+
+  .secondaryHeading {
+    @apply text-3xl font-bold;
+  }
+
+  .tertiaryHeading {
+    @apply text-2xl font-semibold;
+  }
+
+  /* Accessibility - Extra Large Text Sizes */
+  .bodyTextxlg {
+    font-size: 1.25rem !important;
+  }
+
+  .bodyTextxlg p,
+  .bodyTextxlg span:not(.text-5xl):not(.text-6xl):not(.text-7xl),
+  .bodyTextxlg div:not([class*="text-"]),
+  .bodyTextxlg li,
+  .bodyTextxlg a,
+  .bodyTextxlg label,
+  .bodyTextxlg button {
+    font-size: 1.25rem !important;
+  }
+
+  .bodyTextxlg .primaryHeading,
+  .bodyTextxlg h1 {
+    font-size: 3.75rem !important;
+  }
+
+  .bodyTextxlg .secondaryHeading,
+  .bodyTextxlg h2 {
+    font-size: 3rem !important;
+  }
+
+  .bodyTextxlg .tertiaryHeading,
+  .bodyTextxlg h3 {
+    font-size: 2.25rem !important;
+  }
+
+  .bodyTextxlg h4 {
+    font-size: 1.875rem !important;
+  }
+
+  .bodyTextxlg h5 {
+    font-size: 1.5rem !important;
+  }
+
+  .bodyTextxlg h6 {
+    font-size: 1.375rem !important;
+  }
+
+  .bodyTextxlg small {
+    font-size: 1rem !important;
+  }
+
+  /* Accessibility - Extra Extra Large Text Sizes */
+  .bodyTextxxlg {
+    font-size: 1.5rem !important;
+  }
+
+  .bodyTextxxlg p,
+  .bodyTextxxlg span:not(.text-5xl):not(.text-6xl):not(.text-7xl),
+  .bodyTextxxlg div:not([class*="text-"]),
+  .bodyTextxxlg li,
+  .bodyTextxxlg a,
+  .bodyTextxxlg label,
+  .bodyTextxxlg button {
+    font-size: 1.5rem !important;
+  }
+
+  .bodyTextxxlg .primaryHeading,
+  .bodyTextxxlg h1 {
+    font-size: 4.5rem !important;
+  }
+
+  .bodyTextxxlg .secondaryHeading,
+  .bodyTextxxlg h2 {
+    font-size: 3.75rem !important;
+  }
+
+  .bodyTextxxlg .tertiaryHeading,
+  .bodyTextxxlg h3 {
+    font-size: 3rem !important;
+  }
+
+  .bodyTextxxlg h4 {
+    font-size: 2.25rem !important;
+  }
+
+  .bodyTextxxlg h5 {
+    font-size: 1.875rem !important;
+  }
+
+  .bodyTextxxlg h6 {
+    font-size: 1.5rem !important;
+  }
+
+  .bodyTextxxlg small {
+    font-size: 1.25rem !important;
+  }
+
+  /* Accessibility - Line Height Adjustments */
+  .lineHeightBigger {
+    line-height: 2;
+  }
+
+  .lineHeightBiggest {
+    line-height: 2.5;
+  }
+}
+
+/* Custom File Input Styles - Nature Theme */
+input[type="file"]::file-selector-button {
+  font: inherit;
+  font-weight: 500;
+  font-size: 1rem;
+  padding: 0.8rem 1.2rem;
+  margin-right: 1.2rem;
+  height: 100%;
+  border-radius: 8px;
+  border: none;
+  color: white;
+  background: linear-gradient(135deg, #2da160 0%, #1a653c 100%);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+input[type="file"]::file-selector-button:hover {
+  background: linear-gradient(135deg, #47be7d 0%, #2da160 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(45, 161, 96, 0.3);
+}
+
+/* Dark Mode Specific Styles */
+.dark {
+  color-scheme: dark;
+}
+
+/* Scrollbar Styling - Nature Theme */
+::-webkit-scrollbar {
+  width: 14px;
+  height: 14px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f0ebe4;
+  border-radius: 10px;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #292524;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #2da160, #1a653c);
+  border-radius: 10px;
+  border: 2px solid #f0ebe4;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #47be7d, #2da160);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #47be7d, #2da160);
+  border: 2px solid #292524;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #7dd4a3, #47be7d);
+}
+
+/* Focus Styles - Nature Theme */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #2da160;
+  outline-offset: 2px;
+}
+
+/* Loading Spinner - Nature Theme */
+@keyframes spin-nature {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.spinner-nature {
+  border: 3px solid #d9f2e3;
+  border-top: 3px solid #2da160;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin-nature 1s linear infinite;
+}
+
+/* Page Transitions */
+.page-transition {
+  animation: fadeIn 0.4s ease-out;
+}
+
+/* Nature-themed decorative elements */
+.leaf-decoration::before {
+  content: '🍃';
+  display: inline-block;
+  margin-right: 0.5rem;
+  animation: leafFloat 3s ease-in-out infinite;
+}
+
+.tree-decoration::before {
+  content: '🌳';
+  display: inline-block;
+  margin-right: 0.5rem;
+}
+
+/* Smooth hover transitions for all interactive elements */
+button,
+a,
+input,
+select,
+textarea {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Utility classes for nature theme */
+.text-nature {
+  color: #2da160;
+}
+
+.bg-nature {
+  background-color: #2da160;
+}
+
+.border-nature {
+  border-color: #2da160;
+}
+
+.shadow-nature {
+  box-shadow: 0 4px 14px 0 rgba(45, 161, 96, 0.25);
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Memorial/Peaceful theme utilities */
+.text-memorial {
+  color: #f97316;
+}
+
+.text-peaceful {
+  color: #0c7cff;
+}
+

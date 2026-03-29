@@ -1,0 +1,248 @@
+{
+  "events": [
+    {
+      "id": "evt_001",
+      "title": "Morning Bird Watching Tour",
+      "description": "Join us for an early morning bird watching adventure! Our experienced guides will help you spot and identify various bird species native to the St. Margaret's Bay woodland area. Bring your binoculars and camera to capture these beautiful creatures in their natural habitat. Perfect for both beginners and experienced bird watchers.",
+      "category": "wildlife",
+      "date": "2025-12-28",
+      "startTime": "06:00",
+      "endTime": "08:00",
+      "location": "Main Trail Entrance",
+      "coordinates": {
+        "lat": 44.6488,
+        "lng": -63.5752
+      },
+      "capacity": 15,
+      "spotsAvailable": 11,
+      "price": 0,
+      "imageUrl": "https://images.unsplash.com/photo-1444464666168-49d633b86797?w=800&q=80",
+      "requirements": [
+        "Binoculars (optional, we provide some)",
+        "Comfortable walking shoes",
+        "Warm clothing for early morning",
+        "Water bottle"
+      ],
+      "difficulty": "easy",
+      "ageRestriction": "All ages welcome",
+      "status": "open",
+      "tags": [
+        "birds",
+        "wildlife",
+        "morning",
+        "nature"
+      ],
+      "instructor": {
+        "name": "Sarah Mitchell",
+        "bio": "Sarah has been a bird enthusiast for over 15 years and is certified by the Audubon Society.",
+        "photo": "/images/instructor-sarah.jpg"
+      },
+      "createdAt": "2025-11-01T10:00:00Z",
+      "updatedAt": "2025-11-26T17:51:27.517736Z"
+    },
+    {
+      "id": "evt_002",
+      "title": "Native Plant Identification Workshop",
+      "description": "Learn to identify native plants, trees, and shrubs found throughout the conservation area. This hands-on workshop will teach you about the ecological importance of native species and how they support local wildlife. Perfect for gardeners, nature enthusiasts, and anyone interested in botany.",
+      "category": "workshop",
+      "date": "2025-12-24",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "location": "Education Center",
+      "coordinates": {
+        "lat": 44.649,
+        "lng": -63.575
+      },
+      "capacity": 25,
+      "spotsAvailable": 19,
+      "price": 0,
+      "imageUrl": "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=800&q=80",
+      "requirements": [
+        "Notebook and pen",
+        "Comfortable outdoor clothing",
+        "Water bottle"
+      ],
+      "difficulty": "beginner",
+      "ageRestriction": "12+",
+      "status": "open",
+      "tags": [
+        "plants",
+        "education",
+        "workshop",
+        "botany"
+      ],
+      "instructor": {
+        "name": "Dr. James Thompson",
+        "bio": "Dr. Thompson is a botanist with 20 years of experience studying Maritime flora.",
+        "photo": "/images/instructor-james.jpg"
+      },
+      "createdAt": "2025-11-01T10:00:00Z",
+      "updatedAt": "2025-12-12T22:35:55.626216Z"
+    },
+    {
+      "id": "evt_003",
+      "title": "Trail Maintenance Day",
+      "description": "Help us maintain and improve our beautiful trail system! This volunteer day includes clearing brush, repairing trail markers, and general maintenance work. All tools and refreshments provided. A great way to give back to the community while getting some exercise and fresh air.",
+      "category": "volunteer",
+      "date": "2025-12-20",
+      "startTime": "09:00",
+      "endTime": "13:00",
+      "location": "South Trail Head",
+      "coordinates": {
+        "lat": 44.6485,
+        "lng": -63.5755
+      },
+      "capacity": 30,
+      "spotsAvailable": 21,
+      "price": 0,
+      "imageUrl": "https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?w=800&q=80",
+      "requirements": [
+        "Work gloves (we provide extras)",
+        "Sturdy boots or hiking shoes",
+        "Long pants and long sleeves",
+        "Water bottle and snacks",
+        "Sun protection"
+      ],
+      "difficulty": "moderate",
+      "ageRestriction": "16+ (under 18 with parent/guardian)",
+      "status": "open",
+      "tags": [
+        "volunteer",
+        "trails",
+        "conservation",
+        "community"
+      ],
+      "instructor": {
+        "name": "Mark Davidson",
+        "bio": "Mark is our head trail coordinator with extensive experience in trail building and maintenance.",
+        "photo": "/images/instructor-mark.jpg"
+      },
+      "createdAt": "2025-11-01T10:00:00Z",
+      "updatedAt": "2025-12-04T04:24:27.864275Z"
+    },
+    {
+      "id": "evt_004",
+      "title": "Winter Landscape Photography Walk",
+      "description": "Capture the serene beauty of winter in the woodland conservation area! This guided photography walk will take you to the most scenic winter spots while our instructor shares tips on landscape and nature photography in cold conditions. All skill levels welcome, from smartphone photographers to DSLR enthusiasts.",
+      "category": "seasonal",
+      "date": "2026-10-10",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "location": "Main Trail Entrance",
+      "coordinates": {
+        "lat": 44.6488,
+        "lng": -63.5752
+      },
+      "capacity": 20,
+      "spotsAvailable": 17,
+      "price": 0,
+      "imageUrl": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?w=800&q=80",
+      "requirements": [
+        "Camera (smartphone or professional)",
+        "Comfortable walking shoes",
+        "Weather-appropriate clothing",
+        "Extra batteries/memory cards"
+      ],
+      "difficulty": "easy",
+      "ageRestriction": "All ages welcome",
+      "status": "open",
+      "tags": [
+        "photography",
+        "fall",
+        "autumn",
+        "scenic",
+        "nature"
+      ],
+      "instructor": {
+        "name": "Emma Rodriguez",
+        "bio": "Emma is a professional nature photographer with work featured in National Geographic.",
+        "photo": "/images/instructor-emma.jpg"
+      },
+      "createdAt": "2025-11-01T10:00:00Z",
+      "updatedAt": "2025-11-03T13:59:21.776163Z"
+    },
+    {
+      "id": "evt_005",
+      "title": "Family Nature Scavenger Hunt",
+      "description": "A fun-filled adventure for the whole family! Teams will explore the trails while searching for items on our nature scavenger hunt list. Learn about local plants, animals, and ecosystems while having a blast. Prizes for all participants! Perfect for families with children aged 5-12.",
+      "category": "family",
+      "date": "2025-12-28",
+      "startTime": "11:00",
+      "endTime": "13:00",
+      "location": "Visitor Center",
+      "coordinates": {
+        "lat": 44.6492,
+        "lng": -63.5748
+      },
+      "capacity": 40,
+      "spotsAvailable": 31,
+      "price": 0,
+      "imageUrl": "https://images.unsplash.com/photo-1476234251651-f353703a034d?w=800&q=80",
+      "requirements": [
+        "Comfortable walking shoes",
+        "Weather-appropriate clothing",
+        "Water bottle and snacks",
+        "Sense of adventure!"
+      ],
+      "difficulty": "easy",
+      "ageRestriction": "Family-friendly (children must be with adults)",
+      "status": "open",
+      "tags": [
+        "family",
+        "kids",
+        "fun",
+        "education",
+        "game"
+      ],
+      "instructor": {
+        "name": "Jennifer Lee",
+        "bio": "Jennifer is an environmental educator specializing in family programming.",
+        "photo": "/images/instructor-jennifer.jpg"
+      },
+      "createdAt": "2025-11-01T10:00:00Z",
+      "updatedAt": "2025-12-04T04:27:55.092158Z"
+    },
+    {
+      "id": "evt_006",
+      "title": "Guided Nature Walk: Winter Wildlife",
+      "description": "Discover the fascinating world of winter wildlife! This educational walk will explore how local flora and fauna survive harsh winter conditions. Learn about hibernation, migration, and dormancy while enjoying a peaceful walk through the snowy woods. See animal tracks and signs of winter activity.",
+      "category": "guided-tour",
+      "date": "2026-12-18",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "location": "Main Trail Entrance",
+      "coordinates": {
+        "lat": 44.6488,
+        "lng": -63.5752
+      },
+      "capacity": 20,
+      "spotsAvailable": 19,
+      "price": 0,
+      "imageUrl": "https://images.unsplash.com/photo-1485963631004-f2f00b1d6606?w=800&q=80",
+      "requirements": [
+        "Warm clothing (layered)",
+        "Waterproof boots",
+        "Water bottle",
+        "Notebook (optional)"
+      ],
+      "difficulty": "easy",
+      "ageRestriction": "10+",
+      "status": "open",
+      "tags": [
+        "nature",
+        "education",
+        "winter",
+        "wildlife",
+        "guided"
+      ],
+      "instructor": {
+        "name": "Robert Chen",
+        "bio": "Robert is a naturalist with expertise in wildlife behavior and ecology.",
+        "photo": "/images/instructor-robert.jpg"
+      },
+      "createdAt": "2025-11-01T10:00:00Z",
+      "updatedAt": "2025-11-03T13:43:05.158513Z"
+    }
+  ],
+  "lastId": 6
+}
